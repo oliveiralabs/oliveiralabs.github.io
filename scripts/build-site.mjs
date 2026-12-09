@@ -69,8 +69,9 @@ function footer(locale) {
         <div class="footer-brand">
           <a class="brand" href="${route(locale, "/")}" translate="no"><img src="/site-assets/brand/oliveira-labs.png" width="64" height="64" alt=""><span>Oliveira Labs</span></a>
           <p>${t.footer.line}</p>
+          <p class="footer-legal">${t.footer.legal}</p>
         </div>
-        <div class="footer-column"><strong>${t.footer.explore}</strong><a href="${route(locale, "/apps/")}">${t.nav.products}</a><a href="${route(locale, "/services/")}">${t.nav.services}</a><a href="${route(locale, "/about/")}">${t.nav.about}</a></div>
+        <div class="footer-column"><strong>${t.footer.explore}</strong><a href="${route(locale, "/apps/")}">${t.nav.products}</a><a href="${route(locale, "/services/")}">${t.nav.services}</a><a href="${route(locale, "/about/")}">${t.nav.about}</a><a href="https://cestariapro.web.app" rel="noopener">${t.footer.cestaria}</a></div>
         <div class="footer-column"><strong>${t.footer.contact}</strong><a href="${route(locale, "/support/")}">${t.nav.support}</a><a href="${projectMail(locale)}">${t.nav.project}</a><a href="mailto:${contactEmail}">${contactEmail}</a></div>
         <div class="footer-column"><strong>${t.footer.documents}</strong><a href="/privacy-policy.html">${t.footer.privacy}</a><a href="/app-ads.txt">App-ads.txt</a></div>
       </div>

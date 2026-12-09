@@ -57,7 +57,7 @@ export const copy = {
     about: {
       kicker: "About Oliveira Labs",
       title: "Curiosity is part of the process.",
-      text: "Oliveira Labs is the independent development studio of Antônio Oliveira, based in Brazil. We build and maintain our own products and apply the same practical experience to client projects.",
+      text: "Oliveira Labs is the independent development studio of Antônio Oliveira, operated by Vertente Digital LTDA in Brazil. We build and maintain our own products and apply the same practical experience to client projects.",
       link: "Learn more about the studio",
     },
     finalCta: { title: "Have an app or system in mind?", text: "Tell us what you want to create and we will discuss the best way to begin.", button: "Start a conversation" },
@@ -85,7 +85,7 @@ export const copy = {
       next: "Next product",
       contact: "Contact support",
     },
-    footer: { line: "Apps, systems and digital products built with curiosity.", explore: "Explore", contact: "Contact", documents: "Documents", privacy: "Privacy", location: "Montes Claros, Brazil" },
+    footer: { line: "Apps, systems and digital products built with curiosity.", legal: "Oliveira Labs is a brand of Vertente Digital LTDA · CNPJ 47.578.081/0001-75.", cestaria: "Cestaria Pro", explore: "Explore", contact: "Contact", documents: "Documents", privacy: "Privacy", location: "Montes Claros, Brazil" },
   },
   pt: {
     nav: { products: "Produtos", services: "Serviços", about: "Sobre", support: "Suporte", project: "Iniciar um projeto" },
@@ -140,7 +140,7 @@ export const copy = {
     about: {
       kicker: "Sobre a Oliveira Labs",
       title: "Curiosidade faz parte do processo.",
-      text: "A Oliveira Labs é o estúdio independente de desenvolvimento de Antônio Oliveira, no Brasil. Criamos e mantemos nossos próprios produtos e aplicamos essa experiência prática aos projetos de clientes.",
+      text: "A Oliveira Labs é o estúdio independente de desenvolvimento de Antônio Oliveira, operado pela Vertente Digital LTDA, no Brasil. Criamos e mantemos nossos próprios produtos e aplicamos essa experiência prática aos projetos de clientes.",
       link: "Conhecer melhor o estúdio",
     },
     finalCta: { title: "Tem um aplicativo ou sistema em mente?", text: "Conte o que você deseja criar e vamos conversar sobre a melhor forma de começar.", button: "Iniciar uma conversa" },
@@ -168,6 +168,6 @@ export const copy = {
       next: "Próximo produto",
       contact: "Falar com o suporte",
     },
-    footer: { line: "Aplicativos, sistemas e produtos digitais criados com curiosidade.", explore: "Explorar", contact: "Contato", documents: "Documentos", privacy: "Privacidade", location: "Montes Claros, Brasil" },
+    footer: { line: "Aplicativos, sistemas e produtos digitais criados com curiosidade.", legal: "Oliveira Labs é uma marca da Vertente Digital LTDA · CNPJ 47.578.081/0001-75.", cestaria: "Cestaria Pro", explore: "Explorar", contact: "Contato", documents: "Documentos", privacy: "Privacidade", location: "Montes Claros, Brasil" },
   },
 };

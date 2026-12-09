@@ -1080,6 +1080,11 @@ h3 {
   color: #a9c0d2;
 }
 
+.footer-brand .footer-legal {
+  margin-top: 12px;
+  font-size: 12px;
+}
+
 .footer-column {
   display: flex;
   flex-direction: column;
